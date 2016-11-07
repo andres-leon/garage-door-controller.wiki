@@ -15,3 +15,4 @@ To view a video of the system in operation go to https://www.youtube.com/watch?v
 - Tools to secure magnetic switch to garage and support.
 
 ## Hardware setup and wiring
+![diagram](https://raw.githubusercontent.com/andres-leon/garage-door-controller/master/diagram.png)
