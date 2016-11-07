@@ -6,7 +6,8 @@ To view a video of the system in operation go to https://www.youtube.com/watch?v
 
 ## Assumptions
 - Home Assistant is already installed and running successfully (https://home-assistant.io/getting-started/)
-- You have a MQTT broker configured and already setup in your Home Assistant (https://home-assistant.io/components/mqtt/)
+- You have a MQTT broker configured and already setup.
+- Your Home Assistant is already configured to use the same broker (https://home-assistant.io/components/mqtt/).
 - You have a Raspberry Pi (2 or 3, but better 3) already configured with Raspbian and able to control GPIO pins.
 
 ## Other hardware needed
@@ -23,3 +24,15 @@ To view a video of the system in operation go to https://www.youtube.com/watch?v
 - sudo apt-get upgrade
 - sudo apt-get install build-essential python-dev python-pip
 - sudo pip install paho-mqtt
+
+## Use the python files provided in this project as your basis for your own. 
+- garagecontroller.py: sends the commands to the door opener via the relay and sends door status changes when a command is received from the mqtt broker.
+- update_garagestatus.py: sends updates of the door status to the mqtt broker.
+
+You will need to provide your own MQTT user name, password, and broker address. 
+
+## Running scripts
+I chose to start the scripts using cron:
+- sudo crontab -e
+
+... and configuring them to start on boot. There may be better ways of handling this.
