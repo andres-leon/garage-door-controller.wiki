@@ -18,4 +18,8 @@ To view a video of the system in operation go to https://www.youtube.com/watch?v
 ![diagram](https://raw.githubusercontent.com/andres-leon/garage-door-controller/master/diagram.png)
 [https://raw.githubusercontent.com/andres-leon/garage-door-controller/master/diagram.png](https://raw.githubusercontent.com/andres-leon/garage-door-controller/master/diagram.png)
 
-
+## Update your Pi and then install all needed dependencies
+- sudo apt-get update
+- sudo apt-get upgrade
+- sudo apt-get install build-essential python-dev python-pip
+- sudo pip install paho-mqtt
