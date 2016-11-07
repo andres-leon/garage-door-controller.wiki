@@ -36,3 +36,7 @@ I chose to start the scripts using cron:
 - sudo crontab -e
 
 ... and configuring them to start on boot. There may be better ways of handling this.
+
+## In your Home Assistant
+- Add the content of the file configuration_for_garage_door_sensor.yaml int your configuarion.yaml. 
+- add sensor to your user interface.
