@@ -2,7 +2,7 @@
 
 ## Using Raspberry Pi, Python, MQTT, Home Assistant, a relay, and a magnetic proximity sensor, I open, close, stop, and report the status of my garage door.
 
-## Video demo of the system in operation within Home Assistant(https://www.youtube.com/watch?v=m_tDeZUco10)
+## [Video demonstration through the Home Assistant User Interface](https://www.youtube.com/watch?v=m_tDeZUco10)
 
 ## Assumptions
 - Home Assistant is already installed and running successfully (https://home-assistant.io/getting-started/)
